@@ -1,0 +1,16 @@
+{
+  "stable": {
+    "95": [
+      {
+        "crate": {
+          "path": "cfg_match!",
+          "url": "https://docs.rs/cfg-match/latest/cfg_match/macro.cfg_match.html"
+        },
+        "std": {
+          "path": "std::cfg_select!",
+          "url": "https://doc.rust-lang.org/std/macro.cfg_select.html"
+        }
+      }
+    ]
+  }
+}
