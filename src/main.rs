@@ -198,7 +198,6 @@ fn main() {
 
     if !std::env::args().any(|a| a == "--commit") {
         println!("validated - {} bytes when serialized", s.v.len());
-        std::fs::write("all.bin", &s.v).expect("failed to create output file");
         return;
     }
 
