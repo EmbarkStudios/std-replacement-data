@@ -1,0 +1,32 @@
+{
+  "stable": {
+    "98": [
+      {
+        "crate": {
+          "path": "itoa::Buffer",
+          "url": "https://docs.rs/itoa/latest/itoa/struct.Buffer.html"
+        },
+        "std": {
+          "path": "core::fmt::NumBuffer",
+          "url": "https://doc.rust-lang.org/stable/core/fmt/struct.NumBuffer.html"
+        }
+      },
+      {
+        "crate": {
+          "path": "itoa::Integer",
+          "url": "https://docs.rs/itoa/latest/itoa/trait.Integer.html"
+        },
+        "std": {
+          "path": "core::fmt::NumBufferTrait",
+          "url": "https://doc.rust-lang.org/stable/core/fmt/trait.NumBufferTrait.html"
+        }
+      }
+    ]
+  },
+  "unavailable": [
+    {
+      "path": "itoa::Buffer::format",
+      "url": "https://github.com/rust-lang/std-replacement-data/pull/19#issuecomment-4979897796"
+    }
+  ]
+}
