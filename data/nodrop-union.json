@@ -1,0 +1,28 @@
+{
+  "stable": {
+    "20": [
+      {
+        "crate": {
+          "path": "NoDrop",
+          "url": "https://docs.rs/crate/nodrop-union/0.1.11"
+        },
+        "std": {
+          "path": "std::mem::ManuallyDrop",
+          "url": "https://doc.rust-lang.org/std/mem/struct.ManuallyDrop.html"
+        }
+      }
+    ],
+    "36": [
+      {
+        "crate": {
+          "path": "NoDrop",
+          "url": "https://docs.rs/crate/nodrop-union/0.1.11"
+        },
+        "std": {
+          "path": "std::mem::MaybeUninit",
+          "url": "https://doc.rust-lang.org/std/mem/union.MaybeUninit.html"
+        }
+      }
+    ]
+  }
+}
