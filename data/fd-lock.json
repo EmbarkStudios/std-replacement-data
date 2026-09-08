@@ -1,0 +1,46 @@
+{
+  "stable": {
+    "89": [
+      {
+        "crate": {
+          "path": "fd_lock::RwLock::read",
+          "url": "https://docs.rs/fd-lock/latest/fd_lock/struct.RwLock.html#method.read"
+        },
+        "std": {
+          "path": "std::fs::File::lock_shared",
+          "url": "https://doc.rust-lang.org/std/fs/struct.File.html#method.lock_shared"
+        }
+      },
+      {
+        "crate": {
+          "path": "fd_lock::RwLock::try_read",
+          "url": "https://docs.rs/fd-lock/latest/fd_lock/struct.RwLock.html#method.try_read"
+        },
+        "std": {
+          "path": "std::fs::File::try_lock_shared",
+          "url": "https://doc.rust-lang.org/std/fs/struct.File.html#method.try_lock_shared"
+        }
+      },
+      {
+        "crate": {
+          "path": "fd_lock::RwLock::write",
+          "url": "https://docs.rs/fd-lock/latest/fd_lock/struct.RwLock.html#method.write"
+        },
+        "std": {
+          "path": "std::fs::File::lock",
+          "url": "https://doc.rust-lang.org/std/fs/struct.File.html#method.lock"
+        }
+      },
+      {
+        "crate": {
+          "path": "fd_lock::RwLock::try_write",
+          "url": "https://docs.rs/fd-lock/latest/fd_lock/struct.RwLock.html#method.try_write"
+        },
+        "std": {
+          "path": "std::fs::File::try_lock",
+          "url": "https://doc.rust-lang.org/std/fs/struct.File.html#method.try_lock"
+        }
+      }
+    ]
+  }
+}
