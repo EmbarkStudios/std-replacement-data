@@ -1,0 +1,56 @@
+{
+  "stable": {
+    "89": [
+      {
+        "crate": {
+          "path": "fs2::FileExt::lock_shared",
+          "url": "https://docs.rs/fs2/latest/fs2/trait.FileExt.html#tymethod.lock_shared"
+        },
+        "std": {
+          "path": "std::fs::File::lock_shared",
+          "url": "https://doc.rust-lang.org/std/fs/struct.File.html#method.lock_shared"
+        }
+      },
+      {
+        "crate": {
+          "path": "fs2::FileExt::try_lock_shared",
+          "url": "https://docs.rs/fs2/latest/fs2/trait.FileExt.html#tymethod.try_lock_shared"
+        },
+        "std": {
+          "path": "std::fs::File::try_lock_shared",
+          "url": "https://doc.rust-lang.org/std/fs/struct.File.html#method.try_lock_shared"
+        }
+      },
+      {
+        "crate": {
+          "path": "fs2::FileExt::lock_exclusive",
+          "url": "https://docs.rs/fs2/latest/fs2/trait.FileExt.html#tymethod.lock_exclusive"
+        },
+        "std": {
+          "path": "std::fs::File::lock",
+          "url": "https://doc.rust-lang.org/std/fs/struct.File.html#method.lock"
+        }
+      },
+      {
+        "crate": {
+          "path": "fs2::FileExt::try_lock_exclusive",
+          "url": "https://docs.rs/fs2/latest/fs2/trait.FileExt.html#tymethod.try_lock_exclusive"
+        },
+        "std": {
+          "path": "std::fs::File::try_lock",
+          "url": "https://doc.rust-lang.org/std/fs/struct.File.html#method.try_lock"
+        }
+      },
+      {
+        "crate": {
+          "path": "fs2::FileExt::unlock",
+          "url": "https://docs.rs/fs2/latest/fs2/trait.FileExt.html#tymethod.unlock"
+        },
+        "std": {
+          "path": "std::fs::File::unlock",
+          "url": "https://doc.rust-lang.org/std/fs/struct.File.html#method.unlock"
+        }
+      }
+    ]
+  }
+}

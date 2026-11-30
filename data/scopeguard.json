@@ -1,0 +1,36 @@
+{
+  "stable": {
+    "100": [
+      {
+        "crate": {
+          "path": "scopeguard::guard",
+          "url": "https://docs.rs/scopeguard/latest/scopeguard/fn.guard.html"
+        },
+        "std": {
+          "path": "core::mem::DropGuard::new",
+          "url": "https://doc.rust-lang.org/core/mem/struct.DropGuard.html#method.new"
+        }
+      },
+      {
+        "crate": {
+          "path": "scopeguard::defer!",
+          "url": "https://docs.rs/scopeguard/latest/scopeguard/macro.defer.html"
+        },
+        "std": {
+          "path": "core::mem::DropGuard::new",
+          "url": "https://doc.rust-lang.org/core/mem/struct.DropGuard.html#method.new"
+        }
+      },
+      {
+        "crate": {
+          "path": "scopeguard::ScopeGuard::into_inner",
+          "url": "https://docs.rs/scopeguard/latest/scopeguard/struct.ScopeGuard.html#method.into_inner"
+        },
+        "std": {
+          "path": "core::mem::DropGuard::dismiss",
+          "url": "https://doc.rust-lang.org/core/mem/struct.DropGuard.html#method.dismiss"
+        }
+      }
+    ]
+  }
+}

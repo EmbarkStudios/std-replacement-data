@@ -1,0 +1,16 @@
+{
+  "stable": {
+    "100": [
+      {
+        "crate": {
+          "path": "never_say_never::Never",
+          "url": "https://docs.rs/never-say-never/latest/never_say_never/type.Never.html"
+        },
+        "std": {
+          "path": "!",
+          "url": "https://doc.rust-lang.org/core/primitive.never.html"
+        }
+      }
+    ]
+  }
+}

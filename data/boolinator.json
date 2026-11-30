@@ -1,0 +1,50 @@
+{
+  "stable": {
+    "50": [
+      {
+        "crate": {
+          "path": "boolinator::Boolinator::as_some_from",
+          "url": "https://docs.rs/boolinator/latest/boolinator/trait.Boolinator.html#tymethod.as_some_from"
+        },
+        "std": {
+          "path": "core::bool::then",
+          "url": "https://doc.rust-lang.org/core/primitive.bool.html#method.then"
+        }
+      }
+    ],
+    "62": [
+      {
+        "crate": {
+          "path": "boolinator::Boolinator::as_some",
+          "url": "https://docs.rs/boolinator/latest/boolinator/trait.Boolinator.html#tymethod.as_some"
+        },
+        "std": {
+          "path": "core::bool::then_some",
+          "url": "https://doc.rust-lang.org/core/primitive.bool.html#method.then_some"
+        }
+      }
+    ],
+    "98": [
+      {
+        "crate": {
+          "path": "boolinator::Boolinator::ok_or",
+          "url": "https://docs.rs/boolinator/latest/boolinator/trait.Boolinator.html#tymethod.ok_or"
+        },
+        "std": {
+          "path": "core::bool::ok_or",
+          "url": "https://doc.rust-lang.org/core/primitive.bool.html#method.ok_or"
+        }
+      },
+      {
+        "crate": {
+          "path": "boolinator::Boolinator::ok_or_else",
+          "url": "https://docs.rs/boolinator/latest/boolinator/trait.Boolinator.html#tymethod.ok_or_else"
+        },
+        "std": {
+          "path": "core::bool::ok_or_else",
+          "url": "https://doc.rust-lang.org/core/primitive.bool.html#method.ok_or_else"
+        }
+      }
+    ]
+  }
+}
