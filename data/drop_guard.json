@@ -1,0 +1,16 @@
+{
+  "stable": {
+    "100": [
+      {
+        "crate": {
+          "path": "drop_guard::guard",
+          "url": "https://docs.rs/drop_guard/latest/drop_guard/fn.guard.html"
+        },
+        "std": {
+          "path": "core::mem::DropGuard::new",
+          "url": "https://doc.rust-lang.org/nightly/core/mem/struct.DropGuard.html#method.new"
+        }
+      }
+    ]
+  }
+}

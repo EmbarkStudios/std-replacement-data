@@ -1,0 +1,16 @@
+{
+  "stable": {
+    "100": [
+      {
+        "crate": {
+          "path": "defer::*",
+          "url": "https://docs.rs/defer/latest/defer/"
+        },
+        "std": {
+          "path": "core::mem::DropGuard",
+          "url": "https://doc.rust-lang.org/nightly/core/mem/struct.DropGuard.html"
+        }
+      }
+    ]
+  }
+}
